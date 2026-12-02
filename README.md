@@ -79,7 +79,7 @@ sistema-bic/
 ### Opción A: Ejecución con Docker Compose (Recomendada)
 1. Clonar el repositorio:
    ```bash
-   git clone [https://github.com/YazhwhanMorales/sistema-bic.git](https://github.com/YazhwhanMorales/sistema-bic.git)
+   git clone https://github.com/YazhwhanMorales/sistema-bic.git
    cd sistema-bic
    ```
 2. Crear el archivo `backend/.env` con las variables de entorno necesarias:

@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno (credenciales sensibles)
+.env
+**/.env
+
+# Compilados y respaldos locales
+dist/
+backups/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
